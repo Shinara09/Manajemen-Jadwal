@@ -11,7 +11,7 @@ class AdminSeeder extends Seeder
     {
         Admin::updateOrCreate(
             ['username' => 'admin'],
-            ['password' => 'admin123'] // otomatis di-hash oleh model
+            ['password' => '12345678'] // otomatis di-hash oleh model
         );
     }
 }
